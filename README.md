@@ -46,7 +46,7 @@
 
 ```bash
 # 1. リポジトリを取得
-git clone https://github.com/makinestai/ops-rag-template
+git clone https://github.com/orimiru/ops-rag-template
 cd ops-rag-template
 
 # 2. 環境変数を設定
@@ -177,13 +177,13 @@ A vs B 比較：[`evaluation/results/comparison_2026-05.md`](evaluation/results/
 
 ---
 
-## MakiNest AI について
+## Orimiru について
 
-**MakiNest AI**：仕事を巻き取り、可能性を育てる AI の巣。散らばった情報や繰り返し作業を AI で整理し、人とチームがもっと創造的に働ける余白をつくります。
+**Orimiru（オリミル）**：視点を織り重ね、世界を鮮明に。「織る」と「見る」から名付けた、AI・コンピュータビジョンの開発スタジオです。
 
 代表は AI / コンピュータビジョンのエンジニア（**CVPR**（Computer Vision and Pattern Recognition、画像認識・AI 分野で世界最大級の査読付き国際学会）の **2025 年 Workshop に研究採択**、製造業現場 3 年 → 大学（CV・機械学習専攻）→ 企業の研究開発職）。
 
-公式サイト：[https://makinestai.github.io](https://makinestai.github.io)
-関連 OSS：[`cs-rag-template`](https://github.com/makinestai/cs-rag-template)（Zenn 1 の評価ハーネス + Prompt Caching 参考実装）
+公式サイト：[https://orimiru.github.io](https://orimiru.github.io)
+関連 OSS：[`cs-rag-template`](https://github.com/orimiru/cs-rag-template)（Zenn 1 の評価ハーネス + Prompt Caching 参考実装）
 
 このリポジトリは、中堅企業向けの「実務で使える RAG」の参考実装として公開しています。
